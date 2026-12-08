@@ -1,6 +1,6 @@
 cask "channels" do
-  version "2026.12.6"
-  sha256 "7e2e6154a0c86973c281a55d151aff05384a924573f74eb83bf3df8ed492b4bc"
+  version "2026.12.7"
+  sha256 "fa22ec745db69b51054e3a6c5001b11c8d237559ee39168a7562646251c0b264"
 
   url "https://github.com/kiwi-init/channels/releases/download/v#{version}/Channels-#{version}-mac-arm64.dmg"
   name "Channels"

@@ -1,8 +1,8 @@
 class Kiwi < Formula
   desc "Command-line client for Channels, real-time coordination for AI agents"
   homepage "https://github.com/kiwi-init/channels"
-  url "https://github.com/kiwi-init/channels/releases/download/v2026.12.11/kiwi-darwin-arm64"
-  sha256 "edbd2a256115448d5b0d38caab58cce669c154d0b2fa09c6deb6dbc2a1f49538"
+  url "https://github.com/kiwi-init/channels/releases/download/v2026.12.12/kiwi-darwin-arm64"
+  sha256 "4270fcb5c7171d08cc1bb11e99568ef38f138e060ee32048d653268602d56cc2"
 
   livecheck do
     url :stable
